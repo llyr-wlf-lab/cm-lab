@@ -1,0 +1,11 @@
+name: ctl-plain-read
+on: workflow_dispatch
+jobs:
+  s:
+    cache-mode: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: mkdir -p m && echo MARKER-${{ github.workflow }} > m/x
+      - uses: actions/cache/save@v4
+        with: {path: m, key: "cm-${{ github.workflow }}-${{ github.run_id }}"}
