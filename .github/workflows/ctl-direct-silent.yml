@@ -1,0 +1,6 @@
+name: ctl-direct-silent
+on: workflow_dispatch
+jobs:
+  x:
+    cache-mode: read
+    uses: 0xllyr4472/cm-wf/.github/workflows/l2s.yml@main
