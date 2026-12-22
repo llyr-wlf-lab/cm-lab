@@ -1,0 +1,6 @@
+name: P3-root-chain-write
+on: workflow_dispatch
+cache-mode: read
+jobs:
+  x:
+    uses: 0xllyr4472/cm-wf/.github/workflows/l1.yml@main
