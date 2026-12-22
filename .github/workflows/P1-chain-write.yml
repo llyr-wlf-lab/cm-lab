@@ -1,0 +1,6 @@
+name: P1-chain-write
+on: workflow_dispatch
+jobs:
+  x:
+    cache-mode: read
+    uses: 0xllyr4472/cm-wf/.github/workflows/l1.yml@main
